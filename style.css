@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+*{
+    font-family: Poppins, sans-serif;
+}
+
+header{    
+    width: 100 px;
+    position: fixed;
+    height: 60px;
+    text-align: center;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    gap: 500px;
+}
+
+img{
+    font-size: 30px;
+    right: 40px;
+}
+
+div{
+    display: flex;
+    gap: 30px;
+    color: black;
+}
+.btn {
+ text-decoration: none;
+ background-color: #34083D;
+ color: white;
+ padding: 10px;
+ font-size: 20px;
+ text-align: center;
+ box-sizing: border-box;
+ border-radius: 15px;
+ padding: 7px;
+ font-weight: 100 px;
+}
+
+.btn:hover{
+    color: darkmagenta;
+    background-color: white;
+    border: 70px; 
+}
+
+.Page1{
+    height: 700px;
+    width: 100%;
+    background: url(imagen2/imagen2.png) center center;
+    background-size: cover;
+}
+.Tema1{
+    font-size: 45px;
+    align-content: flex-start;
+    justify-content: flex-start;
+}
+
+#img1{
+    margin-inline: 800px;
+}
+.Primer_Btn{
+    color: white;
+    font-size: 20px;
+    align-content: flex-end;
+    background-color: #7E23FF;
+    border-radius: 25px;
+    padding: 10px;
+    height: 45px;
+    width: 18%;
+    justify-content: flex-start;
+    align-content: flex-start;
+}
+
+
